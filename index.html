@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Morphism Tic Tac Toe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Orbs -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- Start Screen -->
+    <div class="start-screen" id="startScreen">
+        <h1 class="game-title">TIC TAC TOE</h1>
+        <p class="game-subtitle">Player vs Computer</p>
+
+        <p class="difficulty-label">Select Difficulty</p>
+        <div class="difficulty-buttons">
+            <button class="diff-btn selected" data-level="beginner">Beginner</button>
+            <button class="diff-btn" data-level="intermediate">Intermediate</button>
+            <button class="diff-btn" data-level="pro">Pro</button>
+        </div>
+
+        <button class="new-game-btn" id="newGameBtn">New Game</button>
+    </div>
+
+    <!-- Game Screen -->
+    <div class="game-screen" id="gameScreen">
+        <div class="turn-indicator" id="turnIndicator">Your Turn</div>
+        <div class="game-board" id="gameBoard">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+    </div>
+
+    <!-- Result Overlay -->
+    <div class="result-overlay" id="resultOverlay">
+        <div class="result-content">
+            <h2 class="result-title" id="resultTitle">You Win!</h2>
+            <div class="result-buttons">
+                <button class="result-btn" id="playAgainBtn">New Game</button>
+                <button class="result-btn secondary" id="resetBtn">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
